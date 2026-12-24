@@ -2,7 +2,9 @@
 
 An interactive Excel dashboard analysing **10,000 sales records** of Nestlé products across India (2013–2014).
 
-![Dashboard summary](dashboard.png)
+<img width="1225" height="333" alt="dashboard png" src="https://github.com/user-attachments/assets/1a47eb93-b270-4e91-b4d0-9de716dac8be" />
+
+
 
 ## 📌 Key Numbers
 
@@ -28,10 +30,13 @@ To see which cities, states and products drive sales.
 ## 📷 Screenshots
 
 ### Charts and map
-![Charts and map](charts.png)
+<img width="1140" height="446" alt="charts" src="https://github.com/user-attachments/assets/4ba7ed20-eee8-4316-8303-3facbc6f6bf5" />
+
 
 ### Data tables
-![City, state and product tables](tables.png)
+![City, state and product tables]
+<img width="1079" height="415" alt="tables" src="https://github.com/user-attachments/assets/12a389c0-796c-41b3-ad79-1d74a8259517" />
+
 
 ## 🛠️ Tools Used
 Microsoft Excel: SUMIFS, COUNTIF, data validation, doughnut, line, bar and map charts
